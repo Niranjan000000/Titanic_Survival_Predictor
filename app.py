@@ -6,7 +6,7 @@ st.title("Titanic Survival Predictor")
 
 @st.cache_resource
 def load_model():
-    return joblib.load("Titanic_model.joblib")
+    return joblib.load("titanic_model.joblib")
 
 model=load_model()
 
